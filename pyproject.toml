@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hashvault-demo"
+version = "0.1.0"
+description = "A zero-dependency CLI for storing SHA-256 hashes"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+hashvault = "hashvault.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
